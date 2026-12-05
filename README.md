@@ -55,9 +55,8 @@ Integracja była testowana z danymi z falowników Sofar 8.8KTLX-G3 i GoodWe GW50
 ## Konfiguracja
 
 1. **Ustawienia → Urządzenia i usługi → Dodaj integrację → SunIntegrator**.
-2. Podaj źródło danych:
-   - adres URL, np. `http://192.168.0.114/public.json`, albo
-   - ścieżkę do pliku, np. `/config/www/public.json`.
+2. Podaj źródło danych np:
+   - adres URL, np. `http://192.168.*.*/public`
 3. Ustaw odświeżanie (sekundy) i liczbę nieudanych odczytów, po której encje mają stać się niedostępne.
 
 Przy ścieżce do pliku Home Assistant musi mieć dozwolony dostęp do katalogu. Dodaj go w `configuration.yaml` i zrestartuj:
