@@ -1,0 +1,41 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "SunIntegrator",
+        "description": "Podaj adres URL pliku public.json (np. http://192.168.*.*/public).",
+        "data": {
+          "source": "URL lub ścieżka do pliku",
+          "scan_interval": "Odświeżanie (sekundy)",
+          "max_failures": "Liczba nieudanych odczytów zanim encje staną się niedostępne"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Nie można odczytać pliku",
+      "invalid_data": "Plik nie wygląda na poprawny public.json",
+      "path_not_allowed": "Ścieżka nie jest dozwolona. Dodaj katalog do allowlist_external_dirs w configuration.yaml"
+    },
+    "abort": {
+      "already_configured": "Ta bramka jest już skonfigurowana"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "SunIntegrator",
+        "data": {
+          "source": "URL lub ścieżka do pliku",
+          "scan_interval": "Odświeżanie (sekundy)",
+          "max_failures": "Liczba nieudanych odczytów zanim encje staną się niedostępne",
+          "calc_daily": "Falowniki z obliczaną produkcją dzienną (z licznika całkowitego)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Nie można odczytać pliku",
+      "invalid_data": "Plik nie wygląda na poprawny public.json",
+      "path_not_allowed": "Ścieżka nie jest dozwolona. Dodaj katalog do allowlist_external_dirs w configuration.yaml"
+    }
+  }
+}

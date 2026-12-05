@@ -1,0 +1,14 @@
+{
+  "domain": "sunintegrator",
+  "name": "SunIntegrator",
+  "codeowners": [
+    "@arni077r"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/arni077r/ha-sunintegrator",
+  "integration_type": "hub",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/arni077r/ha-sunintegrator/issues",
+  "requirements": [],
+  "version": "1.2.1"
+}
